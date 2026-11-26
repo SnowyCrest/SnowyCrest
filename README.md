@@ -2,9 +2,9 @@
 
 # 🧊 SnowyCrest
 
-**`Digital Craftsman (Developer/3D Modeler/UI Designer)`**
+**`Engineer (Hardware Designer/3D Modeler)`**
 
-I'm a front-end (becoming full-stack) developer aspiring to take advantage of technology for the better of the world. Most of my projects are built with a team of colleagues but I sometimes make some standalone projects to turn an idea that I think is cool & unique into reality.
+I'm an electrical engineering student aspiring to take advantage of technology for the better of the world. Most of my projects are built with a team of colleagues but I sometimes make some standalone projects to turn an idea that I think is cool & unique into reality.
 
 <p align="left">
       <a href="https://github.com/SnowyCrest?tab=followers">
